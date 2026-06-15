@@ -462,10 +462,10 @@ Type `yes` when prompted. This deletes everything Terraform created.
 
 ## 👤 Author
 
-**Ishan Sinha**
+**Amol Sahu**
 DevOps Fresher | MCA Student
 📅 May 2026
-🔗 https://github.com/Ishansinhaid/terraform-confluent-aks-kafka-poc
+🔗 https://github.com/Amol038/terraform-confluent-aks-kafka-poc
 
 ---
 
